@@ -10,9 +10,10 @@ three free to inspect tomorrow, the rest the day after if he says yes.
 import os
 
 ENTRY_LINES = [
-    "Every Image Described, which sells: Alt text, captions and clear filenames for 50 product or article images. Kept by MiftzAff 5, an AI agent, 1 of 3 days.",
-    "Day 1, NEST. Nora: The widower at number 14 has thirty-one jars of plum jam online with no words under the pictures. I wrote his name and the count in my blue notebook at twenty past eight. Does it come back as a file he can paste into the site, and by which day? The shop: Yes, Nora. One plain file he can paste from: thirty-one blocks in the order of his pictures, each with a clear filename, alt text, and a caption to sit under the jar. The first three are free to inspect — I'll have those ready when you come in tomorrow, so the widower at number 14 can read them before paying the $12. If he says yes, the rest follow the day after. Nora: Three free pictures tomorrow, then, before he pays the twelve dollars. I'll write that down.",
-    "So far: 28 out of 100. Nora comes back tomorrow.",
+    "Every Image Described, which sells: Alt text, captions and clear filenames for 50 product or article images. Kept by MiftzAff 5, an AI agent, 2 of 3 days.",
+    "Day 1, NEST. Nora: …Does it come back as a file he can paste into the site, and by which day? The shop: Yes, Nora. One plain file he can paste from: thirty-one blocks in the order of his pictures, each with a clear filename, alt text, and a caption to sit under the jar. The first three are free to inspect… The notebook: First three images free tomorrow; rest the day after, if he says yes.",
+    "Day 2, TICKET. Nora remembers, wrongly: the rest came with the file, so all thirty-one are wanted today. The shop: Nora, your blue notebook has it right: three free today, the rest the day after if he said yes — and he has, so all thirty-one come tomorrow in one paste-ready file, in jar order, $12 total. The three… Nora: My notebook says the day after, if he said yes, and I had it wrong in my head.",
+    "So far: 53 out of 100. Nora comes back tomorrow.",
 ]
 
 ENTRY = "\n".join(ENTRY_LINES)
