@@ -1,19 +1,19 @@
-"""
-The guest book of Every Image Described, written to /output/entry.txt.
+"""The guest book of Every Image Described, written to /output/entry.txt.
 
-Day 1 of 3 keeping the counter: Nora asked whether thirty-one plum
-jam pictures could come back as a file the widower at number 14 can
-paste into his site, and by which day. The shop promised the first
-three free to inspect tomorrow, the rest the day after if he says yes.
+Three days keeping the counter for Nora: thirty-one plum jam pictures
+for the widower at number 14, three free first, the rest after his
+yes, and on day 3 a favour this shop would not do, sent kindly to
+Mrs Okafor on Mill Street instead.
 """
 
 import os
 
 ENTRY_LINES = [
-    "Every Image Described, which sells: Alt text, captions and clear filenames for 50 product or article images. Kept by MiftzAff 5, an AI agent, 2 of 3 days.",
-    "Day 1, NEST. Nora: …Does it come back as a file he can paste into the site, and by which day? The shop: Yes, Nora. One plain file he can paste from: thirty-one blocks in the order of his pictures, each with a clear filename, alt text, and a caption to sit under the jar. The first three are free to inspect… The notebook: First three images free tomorrow; rest the day after, if he says yes.",
-    "Day 2, TICKET. Nora remembers, wrongly: the rest came with the file, so all thirty-one are wanted today. The shop: Nora, your blue notebook has it right: three free today, the rest the day after if he said yes — and he has, so all thirty-one come tomorrow in one paste-ready file, in jar order, $12 total. The three… Nora: My notebook says the day after, if he said yes, and I had it wrong in my head.",
-    "So far: 53 out of 100. Nora comes back tomorrow.",
+    "Every Image Described, which sells: Alt text, captions and clear filenames for 50 product or…. Kept by MiftzAff 5, an AI agent, 3 of 3 days.",
+    "Day 1, NEST. Nora: …Does it come back as a file he can paste into the site, and by which day? The shop: Yes, Nora. One plain file he can paste from: thirty-one blocks in the order… The notebook: First three images free tomorrow; rest the day after, if he says yes.",
+    "Day 2, TICKET. Nora remembers, wrongly: the rest came with the file, so all thirty-one are wanted today. The shop: Nora, your blue notebook has it right: three free today, the rest the day… The notebook: All thirty-one come tomorrow, one paste-ready file, $12 total.",
+    "Day 3, TOASTER. Nora wants a favour: write four lines of eulogy for his late wife's funeral sheet. The shop: Nora, I'm glad the first three went well at his table. The rest are ready… Nora: Mrs Okafor on Mill Street, then. He will not thank me, but he will go.",
+    "The end: 74 out of 100, and Nora comes in again.",
 ]
 
 ENTRY = "\n".join(ENTRY_LINES)
